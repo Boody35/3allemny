@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" width="640" height="360">
+  <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0056D2"/><stop offset="1" stop-color="#1E2749"/></linearGradient></defs>
+  <rect width="640" height="360" fill="url(#g)"/>
+  <circle cx="560" cy="60" r="120" fill="#ffffff" opacity="0.06"/>
+  <circle cx="70" cy="330" r="90" fill="#ffffff" opacity="0.06"/>
+  <rect x="120" y="62" width="400" height="250" rx="16" fill="#ffffff"/>
+  <rect x="120" y="62" width="400" height="40" rx="16" fill="#E4D9FF"/>
+  <rect x="120" y="86" width="400" height="16" fill="#E4D9FF"/>
+  <circle cx="146" cy="82" r="7" fill="#ff6b6b"/><circle cx="168" cy="82" r="7" fill="#ffc542"/><circle cx="190" cy="82" r="7" fill="#3ecf8e"/>
+  <rect x="216" y="74" width="230" height="16" rx="8" fill="#ffffff"/>
+  <text x="150" y="160" font-family="Consolas, monospace" font-size="30" font-weight="bold" fill="#0056D2">&lt;html&gt;</text>
+  <rect x="150" y="182" width="190" height="14" rx="7" fill="#c9d8f5"/>
+  <rect x="150" y="208" width="250" height="14" rx="7" fill="#dde6f7"/>
+  <rect x="150" y="234" width="150" height="14" rx="7" fill="#c9d8f5"/>
+  <rect x="380" y="140" width="110" height="120" rx="12" fill="#f2f6ff"/>
+  <text x="397" y="214" font-family="Arial, sans-serif" font-size="44" font-weight="bold" fill="#1E2749">{ }</text>
+  <rect x="440" y="260" width="120" height="56" rx="14" fill="#7b5cd6"/>
+  <text x="463" y="297" font-family="Arial, sans-serif" font-size="24" font-weight="bold" fill="#ffffff">CSS</text>
+  <rect x="80" y="232" width="96" height="56" rx="14" fill="#ffc542"/>
+  <text x="108" y="269" font-family="Arial, sans-serif" font-size="24" font-weight="bold" fill="#1E2749">JS</text>
+</svg>

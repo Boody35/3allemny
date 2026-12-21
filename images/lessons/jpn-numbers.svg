@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 400" width="780" height="400">
+<rect width="780" height="400" rx="18" fill="#ffffff"/>
+<text x="390" y="50" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="26" font-weight="bold" fill="#1E2749" text-anchor="middle">Numbers 1 to 10</text>
+<rect x="40" y="80" width="128" height="138" rx="14" fill="#e8f0ff"/>
+<text x="104" y="126" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="36" font-weight="bold" fill="#0056D2" text-anchor="middle">1</text>
+<text x="104" y="172" font-family="Hiragino Sans, Hiragino Kaku Gothic ProN, Yu Gothic, Noto Sans CJK JP, Noto Sans JP, sans-serif" font-size="30" font-weight="bold" fill="#1E2749" text-anchor="middle">いち</text>
+<text x="104" y="202" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="18" font-weight="normal" fill="#5b6170" text-anchor="middle">ichi</text>
+<rect x="180" y="80" width="128" height="138" rx="14" fill="#efe9ff"/>
+<text x="244" y="126" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="36" font-weight="bold" fill="#0056D2" text-anchor="middle">2</text>
+<text x="244" y="172" font-family="Hiragino Sans, Hiragino Kaku Gothic ProN, Yu Gothic, Noto Sans CJK JP, Noto Sans JP, sans-serif" font-size="30" font-weight="bold" fill="#1E2749" text-anchor="middle">に</text>
+<text x="244" y="202" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="18" font-weight="normal" fill="#5b6170" text-anchor="middle">ni</text>
+<rect x="320" y="80" width="128" height="138" rx="14" fill="#e8f0ff"/>
+<text x="384" y="126" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="36" font-weight="bold" fill="#0056D2" text-anchor="middle">3</text>
+<text x="384" y="172" font-family="Hiragino Sans, Hiragino Kaku Gothic ProN, Yu Gothic, Noto Sans CJK JP, Noto Sans JP, sans-serif" font-size="30" font-weight="bold" fill="#1E2749" text-anchor="middle">さん</text>
+<text x="384" y="202" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="18" font-weight="normal" fill="#5b6170" text-anchor="middle">san</text>
+<rect x="460" y="80" width="128" height="138" rx="14" fill="#efe9ff"/>
+<text x="524" y="126" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="36" font-weight="bold" fill="#0056D2" text-anchor="middle">4</text>
+<text x="524" y="172" font-family="Hiragino Sans, Hiragino Kaku Gothic ProN, Yu Gothic, Noto Sans CJK JP, Noto Sans JP, sans-serif" font-size="30" font-weight="bold" fill="#1E2749" text-anchor="middle">よん</text>
+<text x="524" y="202" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="18" font-weight="normal" fill="#5b6170" text-anchor="middle">yon</text>
+<rect x="600" y="80" width="128" height="138" rx="14" fill="#e8f0ff"/>
+<text x="664" y="126" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="36" font-weight="bold" fill="#0056D2" text-anchor="middle">5</text>
+<text x="664" y="172" font-family="Hiragino Sans, Hiragino Kaku Gothic ProN, Yu Gothic, Noto Sans CJK JP, Noto Sans JP, sans-serif" font-size="30" font-weight="bold" fill="#1E2749" text-anchor="middle">ご</text>
+<text x="664" y="202" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="18" font-weight="normal" fill="#5b6170" text-anchor="middle">go</text>
+<rect x="40" y="230" width="128" height="138" rx="14" fill="#efe9ff"/>
+<text x="104" y="276" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="36" font-weight="bold" fill="#0056D2" text-anchor="middle">6</text>
+<text x="104" y="322" font-family="Hiragino Sans, Hiragino Kaku Gothic ProN, Yu Gothic, Noto Sans CJK JP, Noto Sans JP, sans-serif" font-size="30" font-weight="bold" fill="#1E2749" text-anchor="middle">ろく</text>
+<text x="104" y="352" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="18" font-weight="normal" fill="#5b6170" text-anchor="middle">roku</text>
+<rect x="180" y="230" width="128" height="138" rx="14" fill="#e8f0ff"/>
+<text x="244" y="276" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="36" font-weight="bold" fill="#0056D2" text-anchor="middle">7</text>
+<text x="244" y="322" font-family="Hiragino Sans, Hiragino Kaku Gothic ProN, Yu Gothic, Noto Sans CJK JP, Noto Sans JP, sans-serif" font-size="30" font-weight="bold" fill="#1E2749" text-anchor="middle">なな</text>
+<text x="244" y="352" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="18" font-weight="normal" fill="#5b6170" text-anchor="middle">nana</text>
+<rect x="320" y="230" width="128" height="138" rx="14" fill="#efe9ff"/>
+<text x="384" y="276" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="36" font-weight="bold" fill="#0056D2" text-anchor="middle">8</text>
+<text x="384" y="322" font-family="Hiragino Sans, Hiragino Kaku Gothic ProN, Yu Gothic, Noto Sans CJK JP, Noto Sans JP, sans-serif" font-size="30" font-weight="bold" fill="#1E2749" text-anchor="middle">はち</text>
+<text x="384" y="352" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="18" font-weight="normal" fill="#5b6170" text-anchor="middle">hachi</text>
+<rect x="460" y="230" width="128" height="138" rx="14" fill="#e8f0ff"/>
+<text x="524" y="276" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="36" font-weight="bold" fill="#0056D2" text-anchor="middle">9</text>
+<text x="524" y="322" font-family="Hiragino Sans, Hiragino Kaku Gothic ProN, Yu Gothic, Noto Sans CJK JP, Noto Sans JP, sans-serif" font-size="30" font-weight="bold" fill="#1E2749" text-anchor="middle">きゅう</text>
+<text x="524" y="352" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="18" font-weight="normal" fill="#5b6170" text-anchor="middle">kyuu</text>
+<rect x="600" y="230" width="128" height="138" rx="14" fill="#efe9ff"/>
+<text x="664" y="276" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="36" font-weight="bold" fill="#0056D2" text-anchor="middle">10</text>
+<text x="664" y="322" font-family="Hiragino Sans, Hiragino Kaku Gothic ProN, Yu Gothic, Noto Sans CJK JP, Noto Sans JP, sans-serif" font-size="30" font-weight="bold" fill="#1E2749" text-anchor="middle">じゅう</text>
+<text x="664" y="352" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="18" font-weight="normal" fill="#5b6170" text-anchor="middle">juu</text>
+</svg>

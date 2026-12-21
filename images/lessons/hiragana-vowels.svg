@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 240" width="780" height="240">
+<rect width="780" height="240" rx="18" fill="#fff7fa"/>
+<text x="390.0" y="50" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="26" font-weight="bold" fill="#1E2749" text-anchor="middle">Hiragana vowels</text>
+<rect x="46" y="86" width="128" height="118" rx="14" fill="#ffe0ea"/>
+<text x="110.0" y="154" font-family="Hiragino Sans, Hiragino Kaku Gothic ProN, Yu Gothic, Noto Sans CJK JP, Noto Sans JP, sans-serif" font-size="58" font-weight="bold" fill="#1E2749" text-anchor="middle">あ</text>
+<text x="110.0" y="188" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="20" font-weight="normal" fill="#5b6170" text-anchor="middle">a</text>
+<rect x="186" y="86" width="128" height="118" rx="14" fill="#ffe0ea"/>
+<text x="250.0" y="154" font-family="Hiragino Sans, Hiragino Kaku Gothic ProN, Yu Gothic, Noto Sans CJK JP, Noto Sans JP, sans-serif" font-size="58" font-weight="bold" fill="#1E2749" text-anchor="middle">い</text>
+<text x="250.0" y="188" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="20" font-weight="normal" fill="#5b6170" text-anchor="middle">i</text>
+<rect x="326" y="86" width="128" height="118" rx="14" fill="#ffe0ea"/>
+<text x="390.0" y="154" font-family="Hiragino Sans, Hiragino Kaku Gothic ProN, Yu Gothic, Noto Sans CJK JP, Noto Sans JP, sans-serif" font-size="58" font-weight="bold" fill="#1E2749" text-anchor="middle">う</text>
+<text x="390.0" y="188" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="20" font-weight="normal" fill="#5b6170" text-anchor="middle">u</text>
+<rect x="466" y="86" width="128" height="118" rx="14" fill="#ffe0ea"/>
+<text x="530.0" y="154" font-family="Hiragino Sans, Hiragino Kaku Gothic ProN, Yu Gothic, Noto Sans CJK JP, Noto Sans JP, sans-serif" font-size="58" font-weight="bold" fill="#1E2749" text-anchor="middle">え</text>
+<text x="530.0" y="188" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="20" font-weight="normal" fill="#5b6170" text-anchor="middle">e</text>
+<rect x="606" y="86" width="128" height="118" rx="14" fill="#ffe0ea"/>
+<text x="670.0" y="154" font-family="Hiragino Sans, Hiragino Kaku Gothic ProN, Yu Gothic, Noto Sans CJK JP, Noto Sans JP, sans-serif" font-size="58" font-weight="bold" fill="#1E2749" text-anchor="middle">お</text>
+<text x="670.0" y="188" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="20" font-weight="normal" fill="#5b6170" text-anchor="middle">o</text>
+</svg>

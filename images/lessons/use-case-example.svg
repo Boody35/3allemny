@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 400" width="760" height="400">
+<rect width="760" height="400" rx="18" fill="#ffffff"/>
+<text x="380" y="44" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="22" font-weight="bold" fill="#1E2749" text-anchor="middle">Example: library use case diagram</text>
+<circle cx="100" cy="150" r="20" fill="none" stroke="#1E2749" stroke-width="3"/><path d="M100 170 V230 M70 190 H130 M100 230 L75 270 M100 230 L125 270" stroke="#1E2749" stroke-width="3" fill="none"/>
+<text x="100" y="300" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="18" font-weight="bold" fill="#1E2749" text-anchor="middle">Member</text>
+<rect x="220" y="70" width="500" height="300" rx="14" fill="none" stroke="#a9b3c4" stroke-width="2"/>
+<text x="470" y="96" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="16" font-weight="normal" fill="#5b6170" text-anchor="middle">Library System</text>
+<ellipse cx="400" cy="140" rx="110" ry="24" fill="#e8f0ff" stroke="#0056D2" stroke-width="2"/>
+<text x="400" y="146" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="17" font-weight="normal" fill="#1E2749" text-anchor="middle">Search books</text>
+<path d="M130 190 L290 140" stroke="#1E2749" stroke-width="2"/>
+<ellipse cx="400" cy="198" rx="110" ry="24" fill="#e8f0ff" stroke="#0056D2" stroke-width="2"/>
+<text x="400" y="204" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="17" font-weight="normal" fill="#1E2749" text-anchor="middle">Borrow a book</text>
+<path d="M130 190 L290 198" stroke="#1E2749" stroke-width="2"/>
+<ellipse cx="400" cy="256" rx="110" ry="24" fill="#e8f0ff" stroke="#0056D2" stroke-width="2"/>
+<text x="400" y="262" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="17" font-weight="normal" fill="#1E2749" text-anchor="middle">Return a book</text>
+<path d="M130 190 L290 256" stroke="#1E2749" stroke-width="2"/>
+<ellipse cx="400" cy="314" rx="110" ry="24" fill="#e8f0ff" stroke="#0056D2" stroke-width="2"/>
+<text x="400" y="320" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="17" font-weight="normal" fill="#1E2749" text-anchor="middle">Sign in</text>
+<path d="M510 198 Q600 260 510 314" stroke="#7b5cd6" stroke-width="2" stroke-dasharray="6 5" fill="none"/>
+<text x="640" y="262" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="15" font-weight="normal" fill="#7b5cd6" text-anchor="middle">&lt;&lt;include&gt;&gt;</text>
+</svg>

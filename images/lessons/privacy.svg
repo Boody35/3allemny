@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 390" width="760" height="390">
+<rect width="760" height="390" rx="18" fill="#ffffff"/>
+<text x="380" y="46" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="24" font-weight="bold" fill="#1E2749" text-anchor="middle">Who sees your data?</text>
+<rect x="300" y="90" width="160" height="230" rx="22" fill="#1E2749"/><rect x="314" y="112" width="132" height="180" rx="8" fill="#e8f0ff"/>
+<circle cx="380" cy="170" r="28" fill="#2e7d5b"/><rect x="362" y="196" width="36" height="30" rx="6" fill="#2e7d5b"/>
+<rect x="90" y="110" width="130" height="60" rx="12" fill="#fff5dc"/>
+<text x="155" y="147" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="18" font-weight="bold" fill="#1E2749" text-anchor="middle">Location</text>
+<path d="M220 140 L300 200" stroke="#a9b3c4" stroke-width="3" stroke-dasharray="6 6"/>
+<rect x="90" y="220" width="130" height="60" rx="12" fill="#ffe0ea"/>
+<text x="155" y="257" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="18" font-weight="bold" fill="#1E2749" text-anchor="middle">Contacts</text>
+<path d="M220 250 L300 200" stroke="#a9b3c4" stroke-width="3" stroke-dasharray="6 6"/>
+<rect x="560" y="110" width="130" height="60" rx="12" fill="#fff5dc"/>
+<text x="625" y="147" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="18" font-weight="bold" fill="#1E2749" text-anchor="middle">Photos</text>
+<path d="M560 140 L460 200" stroke="#a9b3c4" stroke-width="3" stroke-dasharray="6 6"/>
+<rect x="560" y="220" width="130" height="60" rx="12" fill="#ffe0ea"/>
+<text x="625" y="257" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="18" font-weight="bold" fill="#1E2749" text-anchor="middle">Microphone</text>
+<path d="M560 250 L460 200" stroke="#a9b3c4" stroke-width="3" stroke-dasharray="6 6"/>
+<text x="380" y="360" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="18" font-weight="normal" fill="#5b6170" text-anchor="middle">Only allow what the app really needs.</text>
+</svg>

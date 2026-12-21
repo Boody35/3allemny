@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" width="640" height="360">
+  <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2e7d5b"/><stop offset="1" stop-color="#174c37"/></linearGradient></defs>
+  <rect width="640" height="360" fill="url(#g)"/>
+  <circle cx="320" cy="180" r="150" fill="#ffffff" opacity="0.07"/>
+  <path d="M320 70 L410 104 L410 180 Q410 250 320 292 Q230 250 230 180 L230 104 Z" fill="#ffffff"/>
+  <rect x="288" y="168" width="64" height="54" rx="8" fill="#2e7d5b"/>
+  <path d="M300 168 V150 Q300 128 320 128 Q340 128 340 150 V168" fill="none" stroke="#2e7d5b" stroke-width="10"/>
+  <circle cx="320" cy="192" r="7" fill="#ffffff"/><rect x="317" y="194" width="6" height="16" fill="#ffffff"/>
+  <g fill="#bfeedd"><circle cx="120" cy="140" r="26"/><rect x="88" y="172" width="64" height="70" rx="30"/>
+  <circle cx="520" cy="140" r="26"/><rect x="488" y="172" width="64" height="70" rx="30"/></g>
+  <path d="M160 200 Q230 160 250 190" fill="none" stroke="#bfeedd" stroke-width="5" stroke-dasharray="8 8"/>
+  <path d="M480 200 Q410 160 390 190" fill="none" stroke="#bfeedd" stroke-width="5" stroke-dasharray="8 8"/>
+  <circle cx="200" cy="300" r="22" fill="#ffc542"/><text x="190" y="309" font-family="Arial, sans-serif" font-size="26" font-weight="bold" fill="#1E2749">i</text>
+</svg>

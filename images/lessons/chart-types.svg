@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 770 350" width="770" height="350">
+<rect width="770" height="350" rx="18" fill="#ffffff"/>
+<text x="380" y="44" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="22" font-weight="bold" fill="#1E2749" text-anchor="middle">Pick the chart for the question</text>
+<rect x="25" y="70" width="165" height="250" rx="14" fill="#f5f7fb"/><text x="107" y="300" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="16" font-weight="bold" fill="#1E2749" text-anchor="middle">Compare: bar</text>
+<rect x="45" y="210" width="24" height="60" rx="4" fill="#a9c4f2"/>
+<rect x="79" y="160" width="24" height="110" rx="4" fill="#a9c4f2"/>
+<rect x="113" y="120" width="24" height="150" rx="4" fill="#0056D2"/>
+<rect x="147" y="180" width="24" height="90" rx="4" fill="#a9c4f2"/>
+<rect x="210" y="70" width="165" height="250" rx="14" fill="#f5f7fb"/><text x="292" y="300" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="16" font-weight="bold" fill="#1E2749" text-anchor="middle">Trend: line</text>
+<polyline points="230,250 262,220 294,232 326,170 358,150" fill="none" stroke="#2e7d5b" stroke-width="5" stroke-linejoin="round"/>
+<rect x="395" y="70" width="165" height="250" rx="14" fill="#f5f7fb"/><text x="477" y="300" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="16" font-weight="bold" fill="#1E2749" text-anchor="middle">Parts: pie</text>
+<circle cx="477" cy="180" r="62" fill="#E4D9FF"/><path d="M477 180 L477 118 A62 62 0 0 1 536 199 Z" fill="#7b5cd6"/><path d="M477 180 L536 199 A62 62 0 0 1 440 230 Z" fill="#ffc542"/>
+<rect x="580" y="70" width="165" height="250" rx="14" fill="#f5f7fb"/><text x="662" y="300" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="16" font-weight="bold" fill="#1E2749" text-anchor="middle">Relation: scatter</text>
+<circle cx="600" cy="250" r="6" fill="#c2185b"/>
+<circle cx="615" cy="236" r="6" fill="#c2185b"/>
+<circle cx="630" cy="240" r="6" fill="#c2185b"/>
+<circle cx="645" cy="215" r="6" fill="#c2185b"/>
+<circle cx="660" cy="205" r="6" fill="#c2185b"/>
+<circle cx="672" cy="190" r="6" fill="#c2185b"/>
+<circle cx="690" cy="170" r="6" fill="#c2185b"/>
+<circle cx="705" cy="160" r="6" fill="#c2185b"/>
+<circle cx="715" cy="140" r="6" fill="#c2185b"/>
+<circle cx="650" cy="230" r="6" fill="#c2185b"/>
+</svg>
